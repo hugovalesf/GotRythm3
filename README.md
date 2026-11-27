@@ -8,11 +8,15 @@ Aplicación web sencilla para practicar la escucha y la repetición de ritmos.
 
 [Jugar al memory de figuras musicales](https://hugovalesf.github.io/GotRythm3/memory.html)
 
+[Abrir el juego de familias de instrumentos en la web](https://hugovalesf.github.io/GotRythm3/instruments.html)
+
 ## Abrir en local
 
 Desde una copia del repositorio, abre [la aplicación local](./index.html) o abre `index.html` directamente en un navegador moderno. No requiere servidor ni instalar dependencias.
 
 El juego de memoria también puede abrirse directamente en [memory.html](./memory.html).
+
+El clasificador de instrumentos también puede abrirse directamente en [instruments.html](./instruments.html).
 
 ## Uso
 

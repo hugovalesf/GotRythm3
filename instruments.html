@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2f6ef">
+    <title>Familias de instrumentos | Ritmo a primera vista</title>
+    <link rel="stylesheet" href="instruments.css">
+    <script src="instruments.js" defer></script>
+  </head>
+  <body>
+    <main class="game">
+      <header class="topbar">
+        <a class="back-link" href="index.html">← Ritmo a primera vista</a>
+        <nav class="game-nav" aria-label="Otros juegos">
+          <a href="memory.html">Memory musical</a>
+          <span aria-current="page">Familias de instrumentos</span>
+        </nav>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">JUEGO DE CLASIFICACIÓN</p>
+        <h1 id="page-title">¿A qué familia <span>pertenece?</span></h1>
+        <p>Coloca cada instrumento en su familia. Puedes arrastrar las tarjetas o seleccionarlas y tocar un espacio.</p>
+      </section>
+
+      <section class="game-status" aria-label="Progreso del juego">
+        <p id="status-message" aria-live="polite">Elige una tarjeta para empezar.</p>
+        <span class="placed-count" id="placed-count">0 / 11 colocados</span>
+        <button class="reset-button" id="reset-button" type="button" aria-label="Volver a empezar">
+          <span aria-hidden="true">↻</span> Reiniciar
+        </button>
+      </section>
+
+      <section class="instrument-bank" aria-labelledby="bank-title">
+        <div class="section-heading">
+          <h2 id="bank-title">Instrumentos</h2>
+          <span>11 tarjetas</span>
+        </div>
+        <div class="card-list" id="instrument-pool" aria-label="Tarjetas sin clasificar"></div>
+      </section>
+
+      <section class="families" aria-label="Contenedores de familias de instrumentos">
+        <section class="family-group family-wind" aria-labelledby="wind-title">
+          <h2 id="wind-title"><span class="family-index">01</span> Viento</h2>
+          <div class="drop-zone" data-family="wind-metal" role="group" tabindex="0" aria-label="Viento metal, zona para soltar instrumentos">
+            <h3>Metal</h3>
+            <p class="drop-hint">Suelta aquí</p>
+          </div>
+          <div class="drop-zone" data-family="wind-wood" role="group" tabindex="0" aria-label="Viento madera, zona para soltar instrumentos">
+            <h3>Madera</h3>
+            <p class="drop-hint">Suelta aquí</p>
+          </div>
+        </section>
+
+        <section class="family-group family-strings" aria-labelledby="strings-title">
+          <h2 id="strings-title"><span class="family-index">02</span> Cuerda</h2>
+          <div class="drop-zone" data-family="strings-bowed" role="group" tabindex="0" aria-label="Cuerda frotada, zona para soltar instrumentos">
+            <h3>Frotada</h3>
+            <p class="drop-hint">Suelta aquí</p>
+          </div>
+          <div class="drop-zone" data-family="strings-plucked" role="group" tabindex="0" aria-label="Cuerda pulsada, zona para soltar instrumentos">
+            <h3>Pulsada</h3>
+            <p class="drop-hint">Suelta aquí</p>
+          </div>
+          <div class="drop-zone" data-family="strings-struck" role="group" tabindex="0" aria-label="Cuerda percutida, zona para soltar instrumentos">
+            <h3>Percutida</h3>
+            <p class="drop-hint">Suelta aquí</p>
+          </div>
+        </section>
+
+        <section class="family-group family-percussion" aria-labelledby="percussion-title">
+          <h2 id="percussion-title"><span class="family-index">03</span> Percusión</h2>
+          <div class="drop-zone" data-family="percussion-pitched" role="group" tabindex="0" aria-label="Percusión determinada, zona para soltar instrumentos">
+            <h3>Determinada</h3>
+            <p class="drop-hint">Suelta aquí</p>
+          </div>
+          <div class="drop-zone" data-family="percussion-unpitched" role="group" tabindex="0" aria-label="Percusión indeterminada, zona para soltar instrumentos">
+            <h3>Indeterminada</h3>
+            <p class="drop-hint">Suelta aquí</p>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

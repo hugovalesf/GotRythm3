@@ -93,12 +93,18 @@ input {
 }
 
 .companion-link {
-  margin-left: auto;
-  margin-right: 16px;
   color: #526344;
   font-size: 12px;
   font-weight: 700;
   text-decoration: none;
+}
+
+.game-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+  margin-left: auto;
 }
 
 .companion-link:hover {
@@ -533,6 +539,16 @@ h1 span {
 }
 
 @media (max-width: 650px) {
+  .topbar {
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+
+  .game-links {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+  }
+
   .app {
     width: min(100% - 32px, 500px);
     padding-top: 18px;
@@ -543,7 +559,6 @@ h1 span {
   }
 
   .companion-link {
-    margin-right: 10px;
     font-size: 10px;
   }
 
